@@ -1,0 +1,6 @@
+nnunetv2==2.5.1
+numpy
+scipy
+nibabel
+pandas
+statsmodels==0.14.4
